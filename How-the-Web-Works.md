@@ -10,6 +10,7 @@ HTTP is a protocol which allows the fetching of resources, such as HTML document
 * Hyper Text Transfer Protocol is governs how clients get data from, or send data to, a server.
 
 What is a URL?
+
 The address of a given unique resource on the Web
 
 * Short for Uniform Resource Locator, a URL is an address for some internet resource.
